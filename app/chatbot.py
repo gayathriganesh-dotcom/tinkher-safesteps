@@ -6,6 +6,7 @@ def simulate_infrastructure_change(model_bundle, segment_row, change_type, chang
     """
     from app.safety_engine import score_segment
     
+    
     original_score = score_segment(model_bundle, segment_row)
     
     modified_row = segment_row.copy()
